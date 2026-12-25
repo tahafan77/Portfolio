@@ -820,29 +820,35 @@ textarea:focus-visible {
   .experience-top { flex-direction: column; }
 }
 /* Profile Image */
-.profile-img {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid #6366f1;
-    box-shadow: 0 5px 20px rgba(99, 102, 241, 0.3);
-    display: block;
-    margin: 20px auto;
-}
-
-/* Mobile Responsive */
-@media (max-width: 768px) {
-    .profile-img {
-        width: 140px;
-        height: 140px;
-    }
-}
+/* Hero Profile Image */
 .hero-profile-photo {
     width: 180px;
     height: 180px;
     object-fit: cover;
+    object-position: center;
     border-radius: 50%;
     display: block;
     margin: 0 auto 25px;
+    border: 4px solid #00d4ff;
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-profile-photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(0, 212, 255, 0.6);
+}
+
+.hero-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 576px) {
+    .hero-profile-photo {
+        width: 145px;
+        height: 145px;
+    }
 }
