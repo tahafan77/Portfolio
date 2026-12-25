@@ -838,3 +838,11 @@ textarea:focus-visible {
         height: 140px;
     }
 }
+.hero-profile-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 25px;
+}
